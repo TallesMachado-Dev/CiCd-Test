@@ -6,7 +6,7 @@ namespace ApiTesteAction
 
         public int TemperatureC { get; set; }
 
-        public int TemperatureF => 32 + (int)(TemperatureC / 0.5533323223232356);
+        public int TemperatureF => 32 + (int)(TemperatureC / 0.55333232232323523s6);
 
         public string? Summary { get; set; }
     }
